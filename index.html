@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaStream | Future of Workflow</title>
+    <meta name="description" content="A premium SaaS landing page template with a geometric minimalist aesthetic.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body class="bg-ivory-50 text-indigo-950 dark:bg-indigo-950 dark:text-ivory-50 transition-colors duration-300 overflow-x-hidden">
+
+    <!-- Background Decoration -->
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div class="absolute top-[10%] -left-[10%] w-[40vw] h-[40vw] bg-peach-400/10 rounded-full blur-3xl animate-blob"></div>
+        <div class="absolute bottom-[20%] -right-[5%] w-[35vw] h-[35vw] bg-indigo-950/5 dark:bg-peach-400/5 rounded-full blur-3xl animate-blob animation-delay-2000"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-6">
+        <div class="container mx-auto px-6 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 bg-indigo-950 dark:bg-ivory-50 flex items-center justify-center rounded-xl rotate-12 group-hover:rotate-0 transition-transform duration-300">
+                    <i class="ph ph-intersect text-ivory-50 dark:text-indigo-950 text-2xl"></i>
+                </div>
+                <span class="text-2xl font-heading font-extrabold tracking-tight">NovaStream</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-10 glass px-8 py-3 rounded-full">
+                <a href="#features" class="font-medium hover:text-peach-400 transition-colors">Features</a>
+                <a href="#about" class="font-medium hover:text-peach-400 transition-colors">About</a>
+                <a href="#pricing" class="font-medium hover:text-peach-400 transition-colors">Pricing</a>
+                <a href="#faq" class="font-medium hover:text-peach-400 transition-colors">FAQ</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button id="theme-toggle" class="p-3 rounded-full glass hover:bg-peach-400/10 transition-colors">
+                    <i id="theme-icon" class="ph ph-moon text-xl"></i>
+                </button>
+                <a href="#" class="hidden sm:block bg-indigo-950 dark:bg-ivory-50 text-ivory-50 dark:text-indigo-950 px-8 py-3 rounded-full font-bold hover:scale-105 active:scale-95 transition-all">Get Started</a>
+                <button class="md:hidden glass p-3 rounded-lg">
+                    <i class="ph ph-list text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center pt-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Text Content -->
+                <div class="flex-1 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-peach-400/10 text-peach-400 font-bold text-sm mb-8 tracking-wider uppercase">
+                        <i class="ph ph-sparkle animate-pulse"></i>
+                        The next generation of saas
+                    </div>
+                    <h1 class="text-6xl md:text-8xl font-heading font-extrabold leading-[1.1] mb-8 text-gradient">
+                        Redefine Your <br> <span class="tracking-tighter italic">Creative Flow.</span>
+                    </h1>
+                    <p class="text-xl text-indigo-950/60 dark:text-ivory-50/60 max-w-xl mb-12 leading-relaxed">
+                        NovaStream breaks the barriers of traditional workflows. Our geometric engine optimizes your output with mathematical precision and artistic flair.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6">
+                        <a href="#" class="w-full sm:w-auto bg-indigo-950 dark:bg-ivory-50 text-ivory-50 dark:text-indigo-950 px-10 py-5 rounded-2xl font-bold text-lg shadow-2xl shadow-indigo-950/20 dark:shadow-peach-400/10 hover:-translate-y-1 transition-all">Start Free Trial</a>
+                        <a href="#" class="flex items-center gap-3 font-bold group">
+                            <span class="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:bg-peach-400 group-hover:text-white transition-all">
+                                <i class="ph ph-play-fill"></i>
+                            </span>
+                            Watch Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Abstract Visual -->
+                <div class="flex-1 relative">
+                    <div class="relative w-full aspect-square max-w-lg mx-auto">
+                        <!-- Geometric Shapes -->
+                        <div class="absolute inset-0 border-2 border-indigo-950/10 dark:border-ivory-50/10 rounded-[4rem] rotate-6 animate-float"></div>
+                        <div class="absolute inset-0 border-2 border-peach-400/20 rounded-[4rem] -rotate-3 hover:rotate-0 transition-transform duration-700"></div>
+                        <div class="absolute -top-10 -right-10 w-40 h-40 bg-peach-400 rounded-3xl -rotate-12 animate-pulse"></div>
+                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-indigo-950 dark:bg-ivory-50 rounded-full flex items-center justify-center">
+                            <i class="ph ph-cpu text-ivory-50 dark:text-indigo-950 text-4xl animate-spin-slow"></i>
+                        </div>
+                        <!-- Placeholder Image -->
+                        <div class="absolute inset-4 rounded-[3.5rem] overflow-hidden bg-indigo-950/5 dark:bg-ivory-50/5 flex items-center justify-center text-indigo-950/20 dark:text-ivory-50/20">
+                            <i class="ph ph-cube-glass text-9xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-32 bg-indigo-950 text-ivory-50 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-peach-400/5 -skew-x-12 translate-x-1/2"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-2xl mb-24">
+                <h2 class="text-5xl font-heading font-extrabold mb-8 italic">Engineered for <br> Excellence.</h2>
+                <p class="text-lg text-ivory-50/60">
+                    We've tossed the template book. NovaStream is built on a custom architecture that prioritizes modularity and speed without sacrificing design.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <!-- Mosaic Card 1: Wide -->
+                <div class="md:col-span-2 p-10 rounded-3xl bg-ivory-50/5 border border-ivory-50/10 hover:border-peach-400/50 transition-all group">
+                    <i class="ph ph-lightning text-5xl text-peach-400 mb-8"></i>
+                    <h3 class="text-3xl font-heading font-bold mb-4">Neural Processing</h3>
+                    <p class="text-ivory-50/60 leading-relaxed mb-8"> Our engine thinks like you do. It predicts bottlenecks before they happen, keeping your workflow smoother than ever. </p>
+                    <div class="w-full h-2 bg-ivory-50/10 rounded-full overflow-hidden">
+                        <div class="w-[75%] h-full bg-peach-400 animate-pulse"></div>
+                    </div>
+                </div>
+
+                <!-- Mosaic Card 2: Small -->
+                <div class="p-8 rounded-3xl bg-ivory-50/5 border border-ivory-50/10 hover:border-peach-400/50 transition-all">
+                    <i class="ph ph-shield-check text-4xl text-peach-400 mb-6"></i>
+                    <h3 class="text-xl font-heading font-bold mb-3">Enigma Encryption</h3>
+                    <p class="text-sm text-ivory-50/60"> Military grade security for your mental collateral. </p>
+                </div>
+
+                <!-- Mosaic Card 3: Small -->
+                <div class="p-8 rounded-3xl bg-ivory-50/5 border border-ivory-50/10 hover:border-peach-400/50 transition-all">
+                    <i class="ph ph-globe-hemisphere-west text-4xl text-peach-400 mb-6"></i>
+                    <h3 class="text-xl font-heading font-bold mb-3">Global Sync</h3>
+                    <p class="text-sm text-ivory-50/60"> Zero-latency data propagation across continents. </p>
+                </div>
+
+                <!-- Mosaic Card 4: Tall -->
+                <div class="md:row-span-2 md:col-start-4 md:row-start-1 p-10 rounded-3xl bg-peach-400 text-indigo-950 flex flex-col justify-between hover:scale-[1.02] transition-transform">
+                    <div>
+                        <i class="ph ph-abstract-40 text-6xl mb-8"></i>
+                        <h3 class="text-4xl font-heading font-extrabold mb-4 italic">The Nova Method</h3>
+                        <p class="text-indigo-950/80"> A radical new way to organize digital assets using spatial geometry. </p>
+                    </div>
+                    <a href="#" class="inline-flex items-center gap-2 font-bold mt-12 bg-indigo-950 text-ivory-50 py-4 px-6 rounded-2xl">
+                        Learn More <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Mosaic Card 5: Medium -->
+                <div class="md:col-span-3 p-10 rounded-3xl bg-ivory-50/5 border border-ivory-50/10 flex flex-col md:flex-row items-center gap-10">
+                    <div class="flex-1">
+                        <h3 class="text-3xl font-heading font-bold mb-4">Precision Analytics</h3>
+                        <p class="text-ivory-50/60"> Data is useless without insight. We give you both in a stunning visual dashboard. </p>
+                    </div>
+                    <div class="flex-1 w-full grid grid-cols-5 items-end gap-2 h-32">
+                        <div class="bg-ivory-50/20 h-[30%] rounded-t-lg"></div>
+                        <div class="bg-ivory-50/20 h-[60%] rounded-t-lg"></div>
+                        <div class="bg-peach-400 h-[90%] rounded-t-lg"></div>
+                        <div class="bg-ivory-50/20 h-[45%] rounded-t-lg"></div>
+                        <div class="bg-ivory-50/20 h-[75%] rounded-t-lg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-20">
+                <div class="flex-1 relative order-2 lg:order-1">
+                    <div class="absolute -top-10 -left-10 w-64 h-64 bg-peach-400/10 rounded-full blur-3xl"></div>
+                    <div class="relative z-10 grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="h-64 rounded-3xl bg-indigo-950/5 dark:bg-ivory-50/5 flex items-center justify-center">
+                                <i class="ph ph-camera text-5xl opacity-10"></i>
+                            </div>
+                            <div class="h-40 rounded-3xl bg-peach-400"></div>
+                        </div>
+                        <div class="space-y-4 pt-12">
+                            <div class="h-40 rounded-3xl bg-indigo-950 dark:bg-ivory-50"></div>
+                            <div class="h-64 rounded-3xl bg-indigo-950/5 dark:bg-ivory-50/5 flex items-center justify-center">
+                                <i class="ph ph-image text-5xl opacity-10"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Vertical Label -->
+                    <div class="absolute -right-12 top-1/2 -rotate-90 origin-right">
+                        <span class="text-8xl font-heading font-black opacity-[0.03] select-none tracking-widest uppercase">Nova Origin</span>
+                    </div>
+                </div>
+
+                <div class="flex-1 order-1 lg:order-2">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-950/5 dark:bg-ivory-50/5 text-indigo-950/40 dark:text-ivory-50/40 font-bold text-sm mb-8 tracking-widest uppercase">
+                        Our Genesis
+                    </div>
+                    <h2 class="text-5xl font-heading font-extrabold mb-8 italic">Born from the <br> Golden Ratio.</h2>
+                    <p class="text-lg text-indigo-950/60 dark:text-ivory-50/60 mb-8 leading-relaxed">
+                        NovaStream wasn't designed in a boardroom. It was discovered in the overlap of mathematics and art. We believe software should be as beautiful as the results it produces.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl glass flex items-center justify-center shrink-0">
+                                <i class="ph ph-vector-three text-peach-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Geometric Integrity</h4>
+                                <p class="text-indigo-950/40 dark:text-ivory-50/40 text-sm">Every pixel is placed with intentionality according to spatial laws.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl glass flex items-center justify-center shrink-0">
+                                <i class="ph ph-palette text-peach-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Minimalist Ethos</h4>
+                                <p class="text-indigo-950/40 dark:text-ivory-50/40 text-sm">Removal of the unnecessary until only the essential remains.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-32 bg-ivory-50 dark:bg-indigo-950 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl font-heading font-extrabold italic">Echoes of the Stream.</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-10 rounded-[3rem] glass border border-indigo-950/5 flex flex-col justify-between hover:bg-peach-400/5 transition-all">
+                    <div>
+                        <i class="ph ph-quotes text-5xl text-peach-400 mb-8"></i>
+                        <p class="text-xl font-medium leading-relaxed mb-12">
+                            "The geometric approach to workflow seemed abstract at first, but now I can't imagine working linearly ever again."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-indigo-950/10 dark:bg-ivory-50/10"></div>
+                        <div>
+                            <h5 class="font-bold">Elowen Vance</h5>
+                            <span class="text-sm opacity-40">Creative Director @ Aura</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-10 rounded-[3rem] bg-indigo-950 text-ivory-50 shadow-2xl shadow-indigo-950/20 flex flex-col justify-between md:-translate-y-8">
+                    <div>
+                        <i class="ph ph-quotes text-5xl text-peach-400 mb-8"></i>
+                        <p class="text-xl font-medium leading-relaxed mb-12">
+                            "NovaStream isn't just a tool; it's a paradigm shift. Our output has increased by 40% since the migration."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-ivory-50/20"></div>
+                        <div>
+                            <h5 class="font-bold">Marcus Thorne</h5>
+                            <span class="text-sm opacity-40">CTO @ Helix Systems</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-10 rounded-[3rem] glass border border-indigo-950/5 flex flex-col justify-between hover:bg-peach-400/5 transition-all">
+                    <div>
+                        <i class="ph ph-quotes text-5xl text-peach-400 mb-8"></i>
+                        <p class="text-xl font-medium leading-relaxed mb-12">
+                            "The minimalist UI keeps me in a flow state for hours. It's the first SaaS that feels like it respects my attention."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-indigo-950/10 dark:bg-ivory-50/10"></div>
+                        <div>
+                            <h5 class="font-bold">Sasha Gray</h5>
+                            <span class="text-sm opacity-40">Independent Artist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-20">
+                <div class="flex-1 relative order-2 lg:order-1">
+                    <div class="absolute -top-10 -left-10 w-64 h-64 bg-peach-400/10 rounded-full blur-3xl"></div>
+                    <div class="relative z-10 grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="h-64 rounded-3xl bg-indigo-950/5 dark:bg-ivory-50/5 flex items-center justify-center">
+                                <i class="ph ph-camera text-5xl opacity-10"></i>
+                            </div>
+                            <div class="h-40 rounded-3xl bg-peach-400"></div>
+                        </div>
+                        <div class="space-y-4 pt-12">
+                            <div class="h-40 rounded-3xl bg-indigo-950 dark:bg-ivory-50"></div>
+                            <div class="h-64 rounded-3xl bg-indigo-950/5 dark:bg-ivory-50/5 flex items-center justify-center">
+                                <i class="ph ph-image text-5xl opacity-10"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Vertical Label -->
+                    <div class="absolute -right-12 top-1/2 -rotate-90 origin-right">
+                        <span class="text-8xl font-heading font-black opacity-[0.03] select-none tracking-widest uppercase">Nova Origin</span>
+                    </div>
+                </div>
+
+                <div class="flex-1 order-1 lg:order-2">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-950/5 dark:bg-ivory-50/5 text-indigo-950/40 dark:text-ivory-50/40 font-bold text-sm mb-8 tracking-widest uppercase">
+                        Our Genesis
+                    </div>
+                    <h2 class="text-5xl font-heading font-extrabold mb-8 italic">Born from the <br> Golden Ratio.</h2>
+                    <p class="text-lg text-indigo-950/60 dark:text-ivory-50/60 mb-8 leading-relaxed">
+                        NovaStream wasn't designed in a boardroom. It was discovered in the overlap of mathematics and art. We believe software should be as beautiful as the results it produces.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl glass flex items-center justify-center shrink-0">
+                                <i class="ph ph-vector-three text-peach-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Geometric Integrity</h4>
+                                <p class="text-indigo-950/40 dark:text-ivory-50/40 text-sm">Every pixel is placed with intentionality according to spatial laws.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl glass flex items-center justify-center shrink-0">
+                                <i class="ph ph-palette text-peach-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Minimalist Ethos</h4>
+                                <p class="text-indigo-950/40 dark:text-ivory-50/40 text-sm">Removal of the unnecessary until only the essential remains.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-32 bg-ivory-50 dark:bg-indigo-950 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl font-heading font-extrabold italic">Echoes of the Stream.</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-10 rounded-[3rem] glass border border-indigo-950/5 flex flex-col justify-between hover:bg-peach-400/5 transition-all">
+                    <div>
+                        <i class="ph ph-quotes text-5xl text-peach-400 mb-8"></i>
+                        <p class="text-xl font-medium leading-relaxed mb-12">
+                            "The geometric approach to workflow seemed abstract at first, but now I can't imagine working linearly ever again."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-indigo-950/10 dark:bg-ivory-50/10"></div>
+                        <div>
+                            <h5 class="font-bold">Elowen Vance</h5>
+                            <span class="text-sm opacity-40">Creative Director @ Aura</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-10 rounded-[3rem] bg-indigo-950 text-ivory-50 shadow-2xl shadow-indigo-950/20 flex flex-col justify-between md:-translate-y-8">
+                    <div>
+                        <i class="ph ph-quotes text-5xl text-peach-400 mb-8"></i>
+                        <p class="text-xl font-medium leading-relaxed mb-12">
+                            "NovaStream isn't just a tool; it's a paradigm shift. Our output has increased by 40% since the migration."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-ivory-50/20"></div>
+                        <div>
+                            <h5 class="font-bold">Marcus Thorne</h5>
+                            <span class="text-sm opacity-40">CTO @ Helix Systems</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-10 rounded-[3rem] glass border border-indigo-950/5 flex flex-col justify-between hover:bg-peach-400/5 transition-all">
+                    <div>
+                        <i class="ph ph-quotes text-5xl text-peach-400 mb-8"></i>
+                        <p class="text-xl font-medium leading-relaxed mb-12">
+                            "The minimalist UI keeps me in a flow state for hours. It's the first SaaS that feels like it respects my attention."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-indigo-950/10 dark:bg-ivory-50/10"></div>
+                        <div>
+                            <h5 class="font-bold">Sasha Gray</h5>
+                            <span class="text-sm opacity-40">Independent Artist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-32">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-heading font-extrabold mb-16 italic">Scale Your Velocity.</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Basic -->
+                <div class="p-10 rounded-[3rem] glass border border-indigo-950/5 hover:-translate-y-2 transition-all">
+                    <span class="text-sm font-bold uppercase tracking-widest text-indigo-950/40">The Explorer</span>
+                    <h3 class="text-5xl font-heading font-extrabold my-6">$0</h3>
+                    <p class="text-indigo-950/60 mb-10 text-sm"> Perfect for testing the geometric waters. </p>
+                    <ul class="space-y-4 mb-12 text-left">
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> Single Workspace</li>
+                        <li class="flex items-center gap-3 text-indigo-950/40"><i class="ph ph-circle text-indigo-950/20"></i> Advanced Engine</li>
+                        <li class="flex items-center gap-3 text-indigo-950/40"><i class="ph ph-circle text-indigo-950/20"></i> Priority Support</li>
+                    </ul>
+                    <a href="#" class="block w-full border-2 border-indigo-950 py-4 rounded-2xl font-bold">Start Free</a>
+                </div>
+
+                <!-- Pro -->
+                <div class="relative p-10 rounded-[3rem] bg-indigo-950 text-ivory-50 shadow-2xl shadow-indigo-950/40 hover:-translate-y-2 transition-all scale-110 z-10">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-peach-400 text-indigo-950 px-6 py-1 rounded-full text-xs font-bold uppercase"> Most Popular </div>
+                    <span class="text-sm font-bold uppercase tracking-widest text-ivory-50/40">The Architect</span>
+                    <h3 class="text-5xl font-heading font-extrabold my-6">$49</h3>
+                    <p class="text-ivory-50/60 mb-10 text-sm"> Total control over your digital landscape. </p>
+                    <ul class="space-y-4 mb-12 text-left font-medium">
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> Infinite Workspaces</li>
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> Neural Engine Access</li>
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> Global Sync Hub</li>
+                    </ul>
+                    <a href="#" class="block w-full bg-peach-400 text-indigo-950 py-4 rounded-2xl font-bold">Upgrade Now</a>
+                </div>
+
+                <!-- Team -->
+                <div class="p-10 rounded-[3rem] glass border border-indigo-950/5 hover:-translate-y-2 transition-all">
+                    <span class="text-sm font-bold uppercase tracking-widest text-indigo-950/40">The Collective</span>
+                    <h3 class="text-5xl font-heading font-extrabold my-6">$99</h3>
+                    <p class="text-indigo-950/60 mb-10 text-sm"> Synchronize your entire organization. </p>
+                    <ul class="space-y-4 mb-12 text-left">
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> Everything in Pro</li>
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> Team Governance</li>
+                        <li class="flex items-center gap-3"><i class="ph ph-check-circle text-peach-400"></i> 1-on-1 Strategy</li>
+                    </ul>
+                    <a href="#" class="block w-full border-2 border-indigo-950 py-4 rounded-2xl font-bold">Join Waitlist</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-32 bg-ivory-50 dark:bg-indigo-950">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-5xl font-heading font-extrabold mb-16 text-center italic">Curiosities.</h2>
+            
+            <div class="space-y-6">
+                <!-- FAQ Item 1 -->
+                <div class="glass rounded-3xl p-8 cursor-pointer group">
+                    <div class="flex items-center justify-between pointer-events-none">
+                        <h4 class="text-xl font-bold">Is NovaStream truly "Original"?</h4>
+                        <i class="ph ph-plus text-peach-400 transition-transform"></i>
+                    </div>
+                    <p class="mt-4 text-indigo-950/60 dark:text-ivory-50/60 hidden">
+                        Absolutely. Every line of code and every design choice was made from scratch to ensure a unique "Geometric Minimalist" aesthetic that doesn't imitate any existing brand.
+                    </p>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="glass rounded-3xl p-8 cursor-pointer group">
+                    <div class="flex items-center justify-between pointer-events-none">
+                        <h4 class="text-xl font-bold">How does the geometric engine work?</h4>
+                        <i class="ph ph-plus text-peach-400 transition-transform"></i>
+                    </div>
+                    <p class="mt-4 text-indigo-950/60 dark:text-ivory-50/60 hidden">
+                        Our engine uses non-linear spatial algorithms to organize data. Instead of traditional lists, it maps your workflow to a multi-dimensional grid for better visualization.
+                    </p>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="glass rounded-3xl p-8 cursor-pointer group">
+                    <div class="flex items-center justify-between pointer-events-none">
+                        <h4 class="text-xl font-bold">Can I export my data as vectors?</h4>
+                        <i class="ph ph-plus text-peach-400 transition-transform"></i>
+                    </div>
+                    <p class="mt-4 text-indigo-950/60 dark:text-ivory-50/60 hidden">
+                        Yes! NovaStream supports SVG and PDF exports, allowing you to take your geometric workflows into any design tool of your choice.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 border-t border-indigo-950/5 dark:border-ivory-50/10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12">
+                <div class="max-w-sm">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-indigo-950 dark:bg-ivory-50 flex items-center justify-center rounded-lg">
+                            <i class="ph ph-intersect text-ivory-50 dark:text-indigo-950 text-xl"></i>
+                        </div>
+                        <span class="text-xl font-heading font-extrabold">NovaStream</span>
+                    </a>
+                    <p class="text-indigo-950/60 dark:text-ivory-50/60">
+                        Designing the future of digital workflows through mathematical elegance and minimalist design principles.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+                    <div>
+                        <h5 class="font-bold mb-6">Platform</h5>
+                        <ul class="space-y-4 text-sm text-indigo-950/60 dark:text-ivory-50/60">
+                            <li><a href="#" class="hover:text-peach-400 transition-colors">Features</a></li>
+                            <li><a href="#" class="hover:text-peach-400 transition-colors">Pricing</a></li>
+                            <li><a href="#" class="hover:text-peach-400 transition-colors">Engine</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold mb-6">Company</h5>
+                        <ul class="space-y-4 text-sm text-indigo-950/60 dark:text-ivory-50/60">
+                            <li><a href="#" class="hover:text-peach-400 transition-colors">Our Story</a></li>
+                            <li><a href="#" class="hover:text-peach-400 transition-colors">Careers</a></li>
+                            <li><a href="#" class="hover:text-peach-400 transition-colors">Press</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold mb-6">Social</h5>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-xl hover:bg-peach-400 hover:text-white transition-all"><i class="ph ph-twitter-logo"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-xl hover:bg-peach-400 hover:text-white transition-all"><i class="ph ph-instagram-logo"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-xl hover:bg-peach-400 hover:text-white transition-all"><i class="ph ph-dribbble-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-20 pt-10 border-t border-indigo-950/5 dark:border-ivory-50/5 flex flex-col sm:flex-row justify-between items-center gap-6 text-xs text-indigo-950/40 dark:text-ivory-50/40 font-bold uppercase tracking-widest">
+                <p>&copy; 2026 NovaStream. Built from Scratch.</p>
+                <div class="flex gap-8">
+                    <a href="#" class="hover:text-peach-400 transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-peach-400 transition-colors">Terms</a>
+                    <a href="#" class="hover:text-peach-400 transition-colors">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./src/main.js" type="module"></script>
+</body>
+</html>
